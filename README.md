@@ -3,6 +3,8 @@
 [![MCP](https://img.shields.io/badge/MCP-Compatible-blue)](https://modelcontextprotocol.io)
 [![Base](https://img.shields.io/badge/Chain-Base-0052FF)](https://base.org)
 [![Tested](https://img.shields.io/badge/Tests-Passing-brightgreen)]()
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-riothegreat-ai-agentfund-mcp-559562b5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-riothegreat-ai-agentfund-mcp-559562b5)
+
 
 MCP server enabling **AI agents to fundraise for projects** on Base chain via milestone-based escrow.
 
